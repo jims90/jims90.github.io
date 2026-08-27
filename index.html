@@ -1,328 +1,1934 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Shahariar Jim — Mechanical Engineering researcher focused on sustainable energy, hybrid power systems, simulation, and machine learning." />
-  <title>Shahariar Jim | Mechanical Engineering & Sustainable Energy</title>
-  <link rel="stylesheet" href="styles.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shahariar Jim | Mechanical Engineering Researcher</title>
+
+    <meta name="description"
+        content="Portfolio of Shahariar Jim — Mechanical Engineering graduate and researcher working on renewable energy, hydrogen systems, biomass gasification, machine learning, and computational engineering.">
+
+    <style>
+
+        /* =========================================================
+           BASIC SETTINGS
+        ========================================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+            background: #ffffff;
+            color: #1c2733;
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+        .container {
+            width: min(1120px, 90%);
+            margin: auto;
+        }
+
+        section {
+            padding: 90px 0;
+        }
+
+        .section-light {
+            background: #f6f9fb;
+        }
+
+        .section-label {
+            color: #167d68;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-size: 38px;
+            line-height: 1.2;
+            margin-bottom: 22px;
+            color: #13202b;
+        }
+
+        .section-intro {
+            max-width: 750px;
+            color: #64717d;
+            margin-bottom: 45px;
+            font-size: 17px;
+        }
+
+        /* =========================================================
+           NAVIGATION
+        ========================================================= */
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.96);
+            border-bottom: 1px solid #e4e9ed;
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-inner {
+            width: min(1120px, 90%);
+            margin: auto;
+            min-height: 72px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 21px;
+            font-weight: 800;
+            color: #13202b;
+        }
+
+        .logo span {
+            color: #167d68;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .nav-links a {
+            color: #52606c;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .nav-links a:hover {
+            color: #167d68;
+        }
+
+        .cv-nav {
+            padding: 9px 17px;
+            border: 1px solid #167d68;
+            border-radius: 6px;
+            color: #167d68 !important;
+        }
+
+        .cv-nav:hover {
+            background: #167d68;
+            color: white !important;
+        }
+
+
+        /* =========================================================
+           HERO
+        ========================================================= */
+
+        .hero {
+            min-height: 680px;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(135deg, #f6faf9 0%, #ffffff 55%, #eef6f4 100%);
+            padding: 80px 0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            gap: 75px;
+            align-items: center;
+        }
+
+        .hello {
+            color: #167d68;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: clamp(52px, 7vw, 82px);
+            line-height: 0.98;
+            color: #13202b;
+            margin-bottom: 20px;
+            letter-spacing: -3px;
+        }
+
+        .hero h2 {
+            font-size: 26px;
+            line-height: 1.35;
+            font-weight: 500;
+            color: #52606c;
+            max-width: 700px;
+            margin-bottom: 25px;
+        }
+
+        .highlight {
+            color: #167d68;
+            font-weight: 700;
+        }
+
+        .hero-description {
+            max-width: 690px;
+            color: #64717d;
+            font-size: 17px;
+            margin-bottom: 32px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .button {
+            padding: 13px 22px;
+            border-radius: 6px;
+            font-weight: 700;
+            display: inline-block;
+            transition: 0.2s;
+        }
+
+        .button-primary {
+            background: #167d68;
+            color: white;
+            border: 1px solid #167d68;
+        }
+
+        .button-primary:hover {
+            background: #106553;
+        }
+
+        .button-secondary {
+            color: #167d68;
+            border: 1px solid #167d68;
+            background: white;
+        }
+
+        .button-secondary:hover {
+            background: #eef8f5;
+        }
+
+
+        /* =========================================================
+           PROFILE PHOTO
+        ========================================================= */
+
+        .photo-wrapper {
+            position: relative;
+        }
+
+        .profile-photo {
+            width: 100%;
+            max-width: 380px;
+            height: 480px;
+            object-fit: cover;
+            object-position: center 20%;
+            border-radius: 16px;
+            display: block;
+            margin-left: auto;
+            box-shadow: 0 22px 50px rgba(20, 55, 47, 0.16);
+        }
+
+        .photo-label {
+            position: absolute;
+            left: 0;
+            bottom: 30px;
+            background: white;
+            border-left: 4px solid #167d68;
+            padding: 16px 22px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.10);
+        }
+
+        .photo-label strong {
+            display: block;
+            color: #13202b;
+        }
+
+        .photo-label span {
+            color: #6a7680;
+            font-size: 13px;
+        }
+
+
+        /* =========================================================
+           ABOUT
+        ========================================================= */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 70px;
+        }
+
+        .about-text p {
+            margin-bottom: 18px;
+            color: #56636f;
+            font-size: 17px;
+        }
+
+        .interest-box {
+            background: #f5f9f8;
+            border-left: 4px solid #167d68;
+            padding: 28px;
+            border-radius: 4px;
+        }
+
+        .interest-box h3 {
+            margin-bottom: 17px;
+        }
+
+        .interest-list {
+            list-style: none;
+        }
+
+        .interest-list li {
+            padding: 9px 0;
+            border-bottom: 1px solid #dfe8e5;
+            color: #53616c;
+        }
+
+        .interest-list li:last-child {
+            border-bottom: none;
+        }
+
+
+        /* =========================================================
+           RESEARCH
+        ========================================================= */
+
+        .research-project {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 45px;
+            align-items: center;
+
+            padding: 38px 0;
+            border-bottom: 1px solid #e0e6ea;
+        }
+
+        .research-project:last-child {
+            border-bottom: none;
+        }
+
+        .research-project:nth-child(even) .project-image {
+            order: 2;
+        }
+
+        .project-image {
+            min-height: 310px;
+            border: 2px dashed #cbd6d2;
+            background: #f8faf9;
+            border-radius: 10px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+            color: #97a39e;
+            padding: 25px;
+        }
+
+        .project-image span {
+            font-size: 14px;
+        }
+
+        /*
+        LATER, REPLACE THE BLANK BOX WITH:
+
+        <div class="project-image">
+            <img src="your-project-image.jpg" alt="Project description">
+        </div>
+
+        AND ADD:
+
+        .project-image img {
+            width: 100%;
+            height: 310px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        */
+
+        .project-type {
+            font-size: 13px;
+            color: #167d68;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.4px;
+        }
+
+        .project-info h3 {
+            margin: 8px 0 15px;
+            font-size: 25px;
+            line-height: 1.35;
+            color: #13202b;
+        }
+
+        .project-info p {
+            color: #5f6c77;
+            margin-bottom: 16px;
+        }
+
+        .project-info ul {
+            margin-left: 20px;
+            color: #5f6c77;
+        }
+
+        .project-info li {
+            margin: 7px 0;
+        }
+
+        .tags {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .tag {
+            background: #e9f4f1;
+            color: #126a58;
+            padding: 6px 11px;
+            font-size: 12px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+
+        /* =========================================================
+           PUBLICATIONS
+        ========================================================= */
+
+        .publication {
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            gap: 22px;
+            padding: 27px 0;
+            border-bottom: 1px solid #e2e7ea;
+        }
+
+        .publication-number {
+            width: 50px;
+            height: 50px;
+            background: #eaf5f2;
+            color: #167d68;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+        }
+
+        .publication h3 {
+            font-size: 18px;
+            margin-bottom: 7px;
+            color: #17242f;
+            line-height: 1.5;
+        }
+
+        .publication p {
+            color: #687580;
+            font-size: 14px;
+        }
+
+        .status {
+            color: #167d68;
+            font-weight: 700;
+        }
+
+        .my-name {
+            font-weight: 700;
+            color: #24323d;
+        }
+
+
+        /* =========================================================
+           ADDITIONAL PROJECTS
+        ========================================================= */
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .small-project {
+            border: 1px solid #dde5e8;
+            padding: 28px;
+            border-radius: 10px;
+            background: white;
+        }
+
+        .small-project:hover {
+            border-color: #9acdc1;
+        }
+
+        .small-project-number {
+            color: #167d68;
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        .small-project h3 {
+            margin: 13px 0 10px;
+            font-size: 19px;
+        }
+
+        .small-project p {
+            color: #65727d;
+            font-size: 15px;
+        }
+
+
+        /* =========================================================
+           EDUCATION + EXPERIENCE
+        ========================================================= */
+
+        .timeline-item {
+            display: grid;
+            grid-template-columns: 190px 1fr;
+            gap: 40px;
+            padding: 30px 0;
+            border-bottom: 1px solid #e2e7ea;
+        }
+
+        .timeline-date {
+            color: #167d68;
+            font-weight: 700;
+        }
+
+        .timeline-content h3 {
+            font-size: 22px;
+            margin-bottom: 5px;
+        }
+
+        .institution {
+            color: #4e5f6b;
+            font-weight: 600;
+            margin-bottom: 13px;
+        }
+
+        .timeline-content p,
+        .timeline-content li {
+            color: #687580;
+        }
+
+        .timeline-content ul {
+            margin-left: 20px;
+        }
+
+
+        /* =========================================================
+           SKILLS
+        ========================================================= */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .skill-box {
+            background: white;
+            border: 1px solid #dde5e8;
+            padding: 27px;
+            border-radius: 10px;
+        }
+
+        .skill-box h3 {
+            font-size: 18px;
+            margin-bottom: 17px;
+            color: #17242f;
+        }
+
+        .skill-items {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .skill {
+            background: #f0f5f4;
+            padding: 7px 11px;
+            border-radius: 4px;
+            font-size: 13px;
+            color: #485660;
+        }
+
+
+        /* =========================================================
+           CONTACT
+        ========================================================= */
+
+        .contact {
+            background: #132b27;
+            color: white;
+        }
+
+        .contact .section-title {
+            color: white;
+        }
+
+        .contact .section-label {
+            color: #7ad6bd;
+        }
+
+        .contact-text {
+            color: #c0d1cc;
+            max-width: 680px;
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .contact-link {
+            color: white;
+            border: 1px solid #4b6d64;
+            padding: 12px 18px;
+            border-radius: 6px;
+        }
+
+        .contact-link:hover {
+            background: #167d68;
+            border-color: #167d68;
+        }
+
+
+        /* =========================================================
+           FOOTER
+        ========================================================= */
+
+        footer {
+            background: #0c1d19;
+            color: #879d97;
+            text-align: center;
+            padding: 24px;
+            font-size: 13px;
+        }
+
+
+        /* =========================================================
+           MOBILE
+        ========================================================= */
+
+        @media (max-width: 850px) {
+
+            .nav-links {
+                display: none;
+            }
+
+            .hero-grid,
+            .about-grid,
+            .research-project,
+            .timeline-item {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding-top: 55px;
+            }
+
+            .photo-wrapper {
+                max-width: 380px;
+            }
+
+            .profile-photo {
+                margin: 0;
+            }
+
+            .photo-label {
+                left: 15px;
+            }
+
+            .research-project:nth-child(even) .project-image {
+                order: initial;
+            }
+
+            .project-grid,
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 65px 0;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+
+        }
+
+    </style>
+
 </head>
+
+
 <body>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#home" aria-label="Home">SJ</a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <nav class="nav" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
+
+
+<!-- =========================================================
+     NAVIGATION
+========================================================= -->
+
+<nav>
+
+    <div class="nav-inner">
+
+        <a href="#home" class="logo">
+            Shahariar<span>.</span>
+        </a>
+
+        <div class="nav-links">
+
+            <a href="#about">About</a>
+
+            <a href="#research">Research</a>
+
+            <a href="#publications">Publications</a>
+
+            <a href="#projects">Projects</a>
+
+            <a href="#education">Education</a>
+
+            <a href="#skills">Skills</a>
+
+            <a href="#contact">Contact</a>
+
+            <a
+                class="cv-nav"
+                href="Shahariar_Jim_CV.pdf"
+                target="_blank">
+                CV
+            </a>
+
+        </div>
+
     </div>
-  </header>
 
-  <main>
-    <section id="home" class="hero">
-      <div class="container hero-grid">
+</nav>
+
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section class="hero" id="home">
+
+    <div class="container hero-grid">
+
         <div>
-          <p class="eyebrow">Mechanical Engineering · Sustainable Energy</p>
-          <h1>Jim</h1>
-          <h2>Building cleaner energy systems through engineering, modeling, and computation.</h2>
-          <p class="hero-copy">
-            Mechanical Engineering student at Rajshahi University of Engineering and Technology (RUET)
-            with research interests in sustainable energy, hybrid power systems, energy modeling,
-            and data-driven engineering.
-          </p>
-          <div class="hero-actions">
-            <a class="btn primary" href="#research">Explore my research</a>
-            <a class="btn secondary" href="Shahariar_Jim_CV.pdf" target="_blank" rel="noopener">Download CV</a>
-            <a class="btn secondary" href="mailto:shahariarjim9998@gmail.com">Contact me</a>
-          </div>
-          <div class="quick-info">
-            <span>📍 Rajshahi, Bangladesh</span>
-            <span>🎓 B.Sc. Mechanical Engineering, RUET</span>
-          </div>
-        </div>
 
-        <aside class="profile-card">
-          <img class="profile-photo" src="profile.png" alt="Portrait of Shahariar Jim" />
-          <p class="profile-role">Research interests</p>
-          <div class="tag-list">
-            <span>Renewable Energy</span>
-            <span>Hybrid Power Systems</span>
-            <span>Energy Modeling</span>
-            <span>Machine Learning</span>
-            <span>Thermal Sciences</span>
-          </div>
-          <div class="profile-links">
-            <a href="Shahariar_Jim_CV.pdf" target="_blank" rel="noopener">CV</a>
-            <a href="mailto:shahariarjim9998@gmail.com">Email</a>
-            <a href="https://www.linkedin.com/in/shahariar-jim-693a83392/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section id="about" class="section">
-      <div class="container narrow">
-        <p class="section-kicker">About</p>
-        <h2 class="section-title">Engineering for reliable and sustainable energy</h2>
-        <p class="lead">
-          I am a Mechanical Engineering student at RUET with a strong interest in sustainable energy
-          technologies. My academic work combines core mechanical-engineering principles with
-          simulation, numerical analysis, programming, and machine learning to study cleaner and
-          more reliable energy systems.
-        </p>
-        <p>
-          My current thesis work focuses on optimizing a hybrid power plant for a remote location,
-          with emphasis on energy-flow analysis, system efficiency, sustainability, and reliability.
-          I am particularly interested in graduate research where computational tools can be used to
-          solve practical problems in renewable energy, thermal-fluid systems, and advanced energy technologies.
-        </p>
-      </div>
-    </section>
-
-    <section id="research" class="section alt">
-      <div class="container">
-        <p class="section-kicker">Research</p>
-        <div class="section-heading-row">
-          <h2 class="section-title">Research focus</h2>
-          <p>Areas I want to develop further through graduate research.</p>
-        </div>
-
-        <div class="cards three">
-          <article class="card">
-            <span class="card-number">01</span>
-            <h3>Sustainable & Renewable Energy</h3>
-            <p>
-              Clean-energy system design and analysis with emphasis on dependable power supply,
-              resource utilization, and long-term sustainability.
-            </p>
-          </article>
-          <article class="card">
-            <span class="card-number">02</span>
-            <h3>Hybrid Power Systems</h3>
-            <p>
-              Modeling and optimization of multi-source power systems for remote and off-grid applications.
-            </p>
-          </article>
-          <article class="card">
-            <span class="card-number">03</span>
-            <h3>Data-Driven Engineering</h3>
-            <p>
-              Applying Python and machine-learning methods to engineering prediction, optimization,
-              and decision-making problems.
-            </p>
-          </article>
-        </div>
-
-        <article class="feature-project">
-          <div>
-            <span class="status">Thesis · Aug 2024–Present</span>
-            <h3>Optimizing a Hybrid Power Plant</h3>
-            <p>
-              My undergraduate thesis investigates a hybrid power-plant system for Nijhum Dwip.
-              The work applies engineering analysis to model system behavior, examine energy flow,
-              identify performance bottlenecks, and improve the sustainability and reliability of
-              power generation for a remote location.
-            </p>
-            <ul class="clean-list">
-              <li>Hybrid energy-system modeling</li>
-              <li>Energy-flow and performance analysis</li>
-              <li>Sustainability and reliability assessment</li>
-              <li>Engineering optimization</li>
-            </ul>
-          </div>
-          <div class="project-visual energy-visual" aria-label="Stylized hybrid energy system diagram">
-            <div class="node sun">PV</div>
-            <div class="node wind">WT</div>
-            <div class="flow-line"></div>
-            <div class="node hub">Hybrid<br/>System</div>
-            <div class="flow-line"></div>
-            <div class="node load">Load</div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="publications" class="section">
-      <div class="container">
-        <p class="section-kicker">Research writing</p>
-        <h2 class="section-title">Publications & scholarly work</h2>
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="dot"></div>
-            <div>
-              <span class="status">Under review · Book chapter</span>
-              <h3>Exhaust Gas Recirculation (EGR) Systems in SI Engines</h3>
-              <p>
-                Contributed an academic book chapter focused on EGR systems in spark-ignition engines,
-                developing research and technical-writing experience in engine technologies.
-              </p>
+            <div class="hello">
+                Mechanical Engineering · Energy Research
             </div>
-          </article>
-          <article class="timeline-item">
-            <div class="dot"></div>
-            <div>
-              <span class="status">Under review · Journal work</span>
-              <h3>A Hybrid Stand-Alone Power System Model Development Using Renewable Energy Sources for Manpura Island, Bangladesh</h3>
-              <p>
-                Assisted with research on a stand-alone renewable power-system model for an island application.
-              </p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
 
-    <section id="projects" class="section alt">
-      <div class="container">
-        <p class="section-kicker">Projects</p>
-        <h2 class="section-title">Selected engineering projects</h2>
-        <div class="cards two">
-          <article class="card project-card">
-            <div class="icon">HVAC</div>
-            <h3>Cooling Load Calculation</h3>
-            <p>
-              Participated in cooling-load calculations for Bangladesh Railway in Rajshahi to assess
-              energy requirements and support HVAC system design.
+            <h1>
+                Shahariar<br>Jim
+            </h1>
+
+            <h2>
+
+                Researching
+
+                <span class="highlight">
+                    sustainable energy systems
+                </span>,
+
+                hydrogen technologies,
+
+                and
+
+                <span class="highlight">
+                    data-driven engineering.
+                </span>
+
+            </h2>
+
+            <p class="hero-description">
+
+                Mechanical Engineering graduate from Rajshahi University
+                of Engineering & Technology (RUET) with research experience
+                in renewable energy systems, hydrogen technologies, biomass
+                gasification, machine learning, and computational engineering.
+
             </p>
-            <div class="tag-list small"><span>Thermal</span><span>HVAC</span><span>Energy</span></div>
-          </article>
-          <article class="card project-card">
-            <div class="icon">CAD</div>
-            <h3>Gear Mechanism Design & 3D Printing</h3>
-            <p>
-              Worked in a team to design a bevel-gear mechanism using CAD and translate the design into a 3D-printed prototype.
-            </p>
-            <div class="tag-list small"><span>Fusion 360</span><span>CAD</span><span>3D Printing</span></div>
-          </article>
-          <article class="card project-card">
-            <div class="icon">IoT</div>
-            <h3>Ultrasonic Smart Glass</h3>
-            <p>
-              Developed a sensor-based smart-glass concept using ultrasonic sensing to assist visually impaired users.
-            </p>
-            <div class="tag-list small"><span>Sensors</span><span>Prototype</span><span>Assistive Tech</span></div>
-          </article>
-          <article class="card project-card">
-            <div class="icon">PRES</div>
-            <h3>Technical Poster Presentation</h3>
-            <p>
-              Presented the ultrasonic sensor-based project in poster format, communicating design objectives,
-              implementation, and engineering relevance.
-            </p>
-            <div class="tag-list small"><span>Communication</span><span>Engineering Design</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
 
-    <section id="experience" class="section">
-      <div class="container">
-        <p class="section-kicker">Experience</p>
-        <h2 class="section-title">Industrial exposure</h2>
-        <article class="experience">
-          <div class="experience-date">Aug–Sep 2024</div>
-          <div>
-            <h3>Industrial Attachment</h3>
-            <p class="org">Bangladesh Industrial Technical Assistance Centre (BITAC) · Dhaka, Bangladesh</p>
-            <ul>
-              <li>Gained practical exposure to technical operations in an industrial environment.</li>
-              <li>Assisted engineers and technicians with maintenance, troubleshooting, and repair activities.</li>
-              <li>Worked around CNC machinery, welding equipment, and electrical systems.</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
+            <div class="hero-buttons">
 
-    <section id="skills" class="section alt">
-      <div class="container">
-        <p class="section-kicker">Capabilities</p>
-        <h2 class="section-title">Technical toolkit</h2>
-        <div class="skill-grid">
-          <div class="skill-group">
-            <h3>Engineering software</h3>
-            <div class="tag-list">
-              <span>MATLAB</span>
-              <span>Fusion 360</span>
-              <span>ANSYS Fluent</span>
-              <span>Aspen Plus</span>
+                <a
+                    href="#research"
+                    class="button button-primary">
+                    View Research
+                </a>
+
+                <a
+                    href="Shahariar_Jim_CV.pdf"
+                    target="_blank"
+                    class="button button-secondary">
+                    Download CV
+                </a>
+
+                <a
+                    href="mailto:shahariarjim9998@gmail.com"
+                    class="button button-secondary">
+                    Contact Me
+                </a>
+
             </div>
-          </div>
-          <div class="skill-group">
-            <h3>Programming & computation</h3>
-            <div class="tag-list">
-              <span>Python</span>
-              <span>C</span>
-              <span>C++</span>
-              <span>Machine Learning</span>
+
+        </div>
+
+
+
+        <div class="photo-wrapper">
+
+            <img
+                src="profile.png"
+                alt="Shahariar Jim"
+                class="profile-photo">
+
+            <div class="photo-label">
+
+                <strong>
+                    Shahariar Jim
+                </strong>
+
+                <span>
+                    Mechanical Engineering · RUET
+                </span>
+
             </div>
-          </div>
-          <div class="skill-group">
-            <h3>Mechanical engineering foundation</h3>
-            <div class="tag-list">
-              <span>Thermodynamics</span>
-              <span>Heat Transfer</span>
-              <span>Fluid Mechanics</span>
-              <span>Solar Energy</span>
-              <span>Solid Mechanics</span>
-              <span>Materials</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <section id="education" class="section">
-      <div class="container">
-        <p class="section-kicker">Education</p>
-        <h2 class="section-title">Academic background</h2>
-        <article class="education-card">
-          <div class="edu-mark">RUET</div>
-          <div>
-            <p class="status">2022–2026</p>
-            <h3>B.Sc. in Mechanical Engineering</h3>
-            <p class="org">Rajshahi University of Engineering and Technology · Rajshahi, Bangladesh</p>
-            <p><strong>GPA:</strong> 3.54 / 4.00</p>
-            <p><strong>Thesis supervisor:</strong> Prof. Dr. Mohammad Shahed Hasan Khan Tushar</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="section contact-section">
-      <div class="container contact-grid">
-        <div>
-          <p class="section-kicker">Contact</p>
-          <h2 class="section-title">Interested in research collaboration or graduate opportunities?</h2>
-          <p class="lead">
-            I am interested in graduate research opportunities related to sustainable energy,
-            hybrid energy systems, thermal-fluid engineering, computational modeling, and machine learning.
-          </p>
         </div>
-        <div class="contact-card">
-          <p>Email</p>
-          <a href="mailto:shahariarjim9998@gmail.com">shahariarjim9998@gmail.com</a>
-          <p>LinkedIn</p>
-          <a href="https://www.linkedin.com/in/shahariar-jim-693a83392/" target="_blank" rel="noopener">linkedin.com/in/shahariar-jim-693a83392/ ↗</a>
-          <p>Location</p>
-          <span>Rajshahi, Bangladesh</span>
-        </div>
-      </div>
-    </section>
-  </main>
 
-  <footer>
-    <div class="container footer-wrap">
-      <span>© <span id="year"></span> Shahariar Jim</span>
-      <span>Mechanical Engineering · Sustainable Energy</span>
     </div>
-  </footer>
 
-  <script src="script.js"></script>
+</section>
+
+
+
+<!-- =========================================================
+     ABOUT
+========================================================= -->
+
+<section id="about">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+
+            <div class="about-text">
+
+                <div class="section-label">
+                    About Me
+                </div>
+
+                <h2 class="section-title">
+                    Engineering cleaner and smarter energy systems
+                </h2>
+
+                <p>
+
+                    I am a Mechanical Engineering graduate from Rajshahi
+                    University of Engineering & Technology (RUET), Bangladesh.
+                    My research interests center on clean energy,
+                    computational engineering, thermal-fluid systems,
+                    and intelligent energy technologies.
+
+                </p>
+
+                <p>
+
+                    My research experience includes Python-based energy-system
+                    simulation, multi-objective optimization, machine-learning
+                    applications for biomass gasification, renewable and hydrogen
+                    energy systems, and experimental investigation of
+                    flow-electrode conductivity.
+
+                </p>
+
+                <p>
+
+                    I am particularly interested in graduate research that combines
+                    mechanical engineering fundamentals with computational methods,
+                    optimization, data analysis, and machine learning to address
+                    practical energy and thermal-fluid engineering problems.
+
+                </p>
+
+            </div>
+
+
+
+            <div>
+
+                <div class="interest-box">
+
+                    <h3>
+                        Research Interests
+                    </h3>
+
+                    <ul class="interest-list">
+
+                        <li>
+                            Renewable & Sustainable Energy
+                        </li>
+
+                        <li>
+                            Hydrogen Energy Systems
+                        </li>
+
+                        <li>
+                            Hybrid Renewable Energy Systems
+                        </li>
+
+                        <li>
+                            Biomass Gasification
+                        </li>
+
+                        <li>
+                            Machine Learning for Engineering
+                        </li>
+
+                        <li>
+                            Multi-Objective Optimization
+                        </li>
+
+                        <li>
+                            Fluid Mechanics & Thermal-Fluid Systems
+                        </li>
+
+                        <li>
+                            Computational Engineering
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     RESEARCH
+========================================================= -->
+
+<section
+    id="research"
+    class="section-light">
+
+    <div class="container">
+
+        <div class="section-label">
+            Research
+        </div>
+
+        <h2 class="section-title">
+            Selected Research
+        </h2>
+
+        <p class="section-intro">
+
+            My research combines energy-system modeling,
+            optimization, machine learning, and experimental analysis
+            to investigate sustainable and intelligent engineering systems.
+
+        </p>
+
+
+
+        <!-- =====================================================
+             RESEARCH PROJECT 1
+        ====================================================== -->
+
+        <div class="research-project">
+
+
+            <!-- BLANK PROJECT IMAGE -->
+
+            <div class="project-image">
+
+                <span>
+
+                    Project Image<br><br>
+
+                    Add your Hybrid Renewable Energy System
+                    figure here later.
+
+                </span>
+
+            </div>
+
+
+
+            <div class="project-info">
+
+                <div class="project-type">
+                    Undergraduate Thesis
+                </div>
+
+                <h3>
+
+                    Design and Multi-Objective Optimization of a
+                    Hydrogen-Based Hybrid Renewable Energy System
+                    for Nijhum Dwip, Bangladesh
+
+                </h3>
+
+                <p>
+
+                    Developed and optimized hybrid energy-system
+                    configurations combining photovoltaic generation,
+                    wind energy, fuel cells, hydrogen storage,
+                    and diesel generation.
+
+                </p>
+
+                <ul>
+
+                    <li>
+                        Developed the system model using Python.
+                    </li>
+
+                    <li>
+                        Applied MOPSO and NSGA-II for
+                        multi-objective optimization.
+                    </li>
+
+                    <li>
+                        Performed optimal component sizing.
+                    </li>
+
+                    <li>
+                        Evaluated economic performance.
+                    </li>
+
+                    <li>
+                        Assessed system reliability and emissions.
+                    </li>
+
+                </ul>
+
+                <div class="tags">
+
+                    <span class="tag">Python</span>
+
+                    <span class="tag">MOPSO</span>
+
+                    <span class="tag">NSGA-II</span>
+
+                    <span class="tag">Hydrogen</span>
+
+                    <span class="tag">PV</span>
+
+                    <span class="tag">Wind Energy</span>
+
+                    <span class="tag">Fuel Cell</span>
+
+                    <span class="tag">Optimization</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+        <!-- =====================================================
+             RESEARCH PROJECT 2
+        ====================================================== -->
+
+        <div class="research-project">
+
+
+            <!-- BLANK PROJECT IMAGE -->
+
+            <div class="project-image">
+
+                <span>
+
+                    Project Image<br><br>
+
+                    Add your Biomass Gasification /
+                    Machine Learning figure here later.
+
+                </span>
+
+            </div>
+
+
+
+            <div class="project-info">
+
+                <div class="project-type">
+                    Journal Manuscript in Preparation
+                </div>
+
+                <h3>
+
+                    Biomass Gasification Syngas Prediction
+                    Using Machine Learning
+
+                </h3>
+
+                <p>
+
+                    Developing machine-learning approaches to predict
+                    syngas composition from biomass gasification
+                    feedstock properties and operating parameters.
+
+                </p>
+
+                <ul>
+
+                    <li>
+                        Developed predictive models for syngas composition.
+                    </li>
+
+                    <li>
+                        Focused particularly on hydrogen production.
+                    </li>
+
+                    <li>
+                        Evaluated multiple regression and
+                        machine-learning models.
+                    </li>
+
+                    <li>
+                        Used Python for data analysis,
+                        modeling, and visualization.
+                    </li>
+
+                </ul>
+
+                <div class="tags">
+
+                    <span class="tag">Machine Learning</span>
+
+                    <span class="tag">Python</span>
+
+                    <span class="tag">Biomass Gasification</span>
+
+                    <span class="tag">Hydrogen</span>
+
+                    <span class="tag">Regression</span>
+
+                    <span class="tag">Data Analysis</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+        <!-- =====================================================
+             RESEARCH PROJECT 3
+        ====================================================== -->
+
+        <div class="research-project">
+
+
+            <!-- BLANK PROJECT IMAGE -->
+
+            <div class="project-image">
+
+                <span>
+
+                    Project Image<br><br>
+
+                    Add your Flow Electrode /
+                    EIS experiment photograph here later.
+
+                </span>
+
+            </div>
+
+
+
+            <div class="project-info">
+
+                <div class="project-type">
+                    Experimental Research
+                </div>
+
+                <h3>
+                    Flow Electrode Conductivity and Impedance Analysis
+                </h3>
+
+                <p>
+
+                    Conducted experimental electrochemical impedance
+                    analysis to study and improve the electrical
+                    conductivity of carbon-based flow electrodes.
+
+                </p>
+
+                <ul>
+
+                    <li>
+                        Performed electrochemical impedance spectroscopy (EIS).
+                    </li>
+
+                    <li>
+                        Used the IM3590 Chemical Impedance Analyzer.
+                    </li>
+
+                    <li>
+                        Investigated conductivity behavior of flow electrodes.
+                    </li>
+
+                    <li>
+                        Contributed to research on carbon mass loading
+                        and channel-width effects.
+                    </li>
+
+                </ul>
+
+                <div class="tags">
+
+                    <span class="tag">EIS</span>
+
+                    <span class="tag">Flow Electrodes</span>
+
+                    <span class="tag">Experimental Research</span>
+
+                    <span class="tag">Impedance Analysis</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     PUBLICATIONS
+========================================================= -->
+
+<section id="publications">
+
+    <div class="container">
+
+        <div class="section-label">
+            Publications
+        </div>
+
+        <h2 class="section-title">
+            Publications & Manuscripts
+        </h2>
+
+        <p class="section-intro">
+
+            Research manuscripts and scholarly work currently
+            under review or in preparation.
+
+        </p>
+
+
+
+        <!-- PUBLICATION 1 -->
+
+        <div class="publication">
+
+            <div class="publication-number">
+                01
+            </div>
+
+            <div>
+
+                <h3>
+
+                    Experimental Investigation of the Effect of Carbon
+                    Mass Loading and Channel Width on the Electrical
+                    Conductivity of Carbon Slurry Flow Electrodes
+
+                </h3>
+
+                <p>
+
+                    Shah Mohammed Takrim,
+                    Avijeet Kumar Roy,
+                    <span class="my-name">Shahariar Jim</span>,
+                    Raihan Karal
+
+                </p>
+
+                <p>
+
+                    Conference Paper · ICMIEE 2026 ·
+                    <span class="status">Under Review</span>
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PUBLICATION 2 -->
+
+        <div class="publication">
+
+            <div class="publication-number">
+                02
+            </div>
+
+            <div>
+
+                <h3>
+
+                    A Hybrid Stand-Alone Power System Model Development
+                    Using Renewable Energy Sources for Manpura Island,
+                    Bangladesh
+
+                </h3>
+
+                <p>
+
+                    Shah Mohammed Takrim,
+                    Md Nur Hossain Nahid,
+                    Mohammad Shahed Hasan Khan Tushar,
+                    <span class="my-name">Shahariar Jim</span>,
+                    Avijeet Kumar Roy,
+                    Barun Kumar Das
+
+                </p>
+
+                <p>
+
+                    Journal Manuscript ·
+                    <span class="status">Under Review</span>
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PUBLICATION 3 -->
+
+        <div class="publication">
+
+            <div class="publication-number">
+                03
+            </div>
+
+            <div>
+
+                <h3>
+
+                    Exhaust Gas Recirculation (EGR)
+                    Systems in SI Engines
+
+                </h3>
+
+                <p>
+                    Academic Book Chapter
+                </p>
+
+                <p>
+                    <span class="status">
+                        Under Review
+                    </span>
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     ADDITIONAL PROJECTS
+========================================================= -->
+
+<section
+    id="projects"
+    class="section-light">
+
+    <div class="container">
+
+        <div class="section-label">
+            Engineering Work
+        </div>
+
+        <h2 class="section-title">
+            Additional Projects
+        </h2>
+
+        <p class="section-intro">
+
+            Selected academic and engineering projects covering
+            thermal engineering, mechanical design, sensors,
+            electronics, and prototyping.
+
+        </p>
+
+
+        <div class="project-grid">
+
+
+            <div class="small-project">
+
+                <span class="small-project-number">
+                    01
+                </span>
+
+                <h3>
+                    Cooling Load Calculation
+                </h3>
+
+                <p>
+
+                    Performed cooling-load assessment for
+                    Bangladesh Railway facilities in Rajshahi.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="small-project">
+
+                <span class="small-project-number">
+                    02
+                </span>
+
+                <h3>
+                    CAD Design & 3D Printing
+                </h3>
+
+                <p>
+
+                    Designed and fabricated a bevel-gear mechanism
+                    using CAD and 3D-printing techniques.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="small-project">
+
+                <span class="small-project-number">
+                    03
+                </span>
+
+                <h3>
+                    Ultrasonic Sensor-Based Smart Glass
+                </h3>
+
+                <p>
+
+                    Developed an ultrasonic sensor-based assistive
+                    device intended to support visually impaired users.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="small-project">
+
+                <span class="small-project-number">
+                    04
+                </span>
+
+                <h3>
+                    Automatic Parking System Using Arduino
+                </h3>
+
+                <p>
+
+                    Developed an Arduino-based automatic parking
+                    gate using an ultrasonic sensor, servo motor,
+                    and PLC-inspired control logic.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     EXPERIENCE
+========================================================= -->
+
+<section id="experience">
+
+    <div class="container">
+
+        <div class="section-label">
+            Experience
+        </div>
+
+        <h2 class="section-title">
+            Industrial Experience
+        </h2>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-date">
+                Aug 2024 – Sep 2024
+            </div>
+
+            <div class="timeline-content">
+
+                <h3>
+                    Industrial Attachment
+                </h3>
+
+                <div class="institution">
+
+                    Bangladesh Industrial Technical Assistance Centre
+                    (BITAC), Dhaka
+
+                </div>
+
+                <ul>
+
+                    <li>
+                        Gained practical experience in industrial
+                        manufacturing and maintenance.
+                    </li>
+
+                    <li>
+                        Assisted with CNC machines,
+                        welding equipment, and electrical systems.
+                    </li>
+
+                    <li>
+                        Participated in troubleshooting
+                        and maintenance activities.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     EDUCATION
+========================================================= -->
+
+<section
+    id="education"
+    class="section-light">
+
+    <div class="container">
+
+        <div class="section-label">
+            Education
+        </div>
+
+        <h2 class="section-title">
+            Academic Background
+        </h2>
+
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-date">
+                2022 – 2026
+            </div>
+
+            <div class="timeline-content">
+
+                <h3>
+                    B.Sc. in Mechanical Engineering
+                </h3>
+
+                <div class="institution">
+
+                    Rajshahi University of Engineering & Technology
+                    (RUET), Rajshahi, Bangladesh
+
+                </div>
+
+                <p>
+                    <strong>CGPA:</strong>
+                    3.54 / 4.00
+                </p>
+
+                <p>
+                    <strong>Graduation:</strong>
+                    August 2026
+                </p>
+
+                <p>
+
+                    <strong>Thesis Supervisor:</strong>
+                    Prof. Dr. Mohammad Shahed H. K. Tushar
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-date">
+                Coursework
+            </div>
+
+            <div class="timeline-content">
+
+                <h3>
+                    Relevant Mechanical Engineering Courses
+                </h3>
+
+                <p>
+
+                    Fluid Mechanics, Thermodynamics,
+                    Heat Transfer, Solar Energy,
+                    Materials and Metallurgy,
+                    Automobile Engineering,
+                    Design of Machine Elements,
+                    and Engineering Mechanics.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-date">
+                Simulation
+            </div>
+
+            <div class="timeline-content">
+
+                <h3>
+                    Laboratory & Simulation Experience
+                </h3>
+
+                <p>
+
+                    <strong>ANSYS Fluent:</strong>
+                    Flow over different shapes, mesh generation,
+                    mesh analysis, and basic flow-field analysis.
+
+                </p>
+
+                <p>
+
+                    <strong>ANSYS Structural:</strong>
+                    Force and stress-distribution analysis on
+                    different shapes and mechanical objects.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     SKILLS
+========================================================= -->
+
+<section id="skills">
+
+    <div class="container">
+
+        <div class="section-label">
+            Technical Skills
+        </div>
+
+        <h2 class="section-title">
+            Tools & Capabilities
+        </h2>
+
+
+        <div class="skills-grid">
+
+
+            <div class="skill-box">
+
+                <h3>
+                    Engineering Software
+                </h3>
+
+                <div class="skill-items">
+
+                    <span class="skill">MATLAB</span>
+
+                    <span class="skill">ANSYS Fluent</span>
+
+                    <span class="skill">ANSYS Structural</span>
+
+                    <span class="skill">Aspen Plus</span>
+
+                    <span class="skill">Fusion 360</span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="skill-box">
+
+                <h3>
+                    Programming
+                </h3>
+
+                <div class="skill-items">
+
+                    <span class="skill">Python</span>
+
+                    <span class="skill">C</span>
+
+                    <span class="skill">C++</span>
+
+                    <span class="skill">PyTorch</span>
+
+                    <span class="skill">TensorFlow</span>
+
+                    <span class="skill">scikit-learn</span>
+
+                    <span class="skill">Pandas</span>
+
+                    <span class="skill">NumPy</span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="skill-box">
+
+                <h3>
+                    Computational & Analysis
+                </h3>
+
+                <div class="skill-items">
+
+                    <span class="skill">Machine Learning</span>
+
+                    <span class="skill">Data Analysis</span>
+
+                    <span class="skill">Scientific Visualization</span>
+
+                    <span class="skill">CFD Fundamentals</span>
+
+                    <span class="skill">Meshing</span>
+
+                    <span class="skill">Flow Analysis</span>
+
+                    <span class="skill">Structural Analysis</span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="skill-box">
+
+                <h3>
+                    Engineering & Research
+                </h3>
+
+                <div class="skill-items">
+
+                    <span class="skill">CAD Design</span>
+
+                    <span class="skill">3D Printing</span>
+
+                    <span class="skill">Arduino</span>
+
+                    <span class="skill">Technical Writing</span>
+
+                    <span class="skill">Multi-Objective Optimization</span>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     CONTACT
+========================================================= -->
+
+<section
+    id="contact"
+    class="contact">
+
+    <div class="container">
+
+        <div class="section-label">
+            Contact
+        </div>
+
+        <h2 class="section-title">
+            Let's Connect
+        </h2>
+
+        <p class="contact-text">
+
+            I am interested in graduate research opportunities
+            and collaborations in sustainable energy,
+            hydrogen systems, computational engineering,
+            machine learning, fluid mechanics, and
+            thermal-fluid systems.
+
+        </p>
+
+
+        <div class="contact-links">
+
+
+            <a
+                href="mailto:shahariarjim9998@gmail.com"
+                class="contact-link">
+
+                Email
+
+            </a>
+
+
+            <a
+                href="https://www.linkedin.com/in/shahariar-jim-693a83392/"
+                target="_blank"
+                class="contact-link">
+
+                LinkedIn
+
+            </a>
+
+
+            <a
+                href="Shahariar_Jim_CV.pdf"
+                target="_blank"
+                class="contact-link">
+
+                Download CV
+
+            </a>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+    © 2026 Shahariar Jim · Mechanical Engineering · Sustainable Energy
+
+</footer>
+
+
 </body>
+
 </html>
